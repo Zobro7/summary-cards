@@ -1,10 +1,45 @@
 # summary-cards
 
-**A Claude skill that turns every final summary into compact, tappable cards you can read in five seconds on a phone.**
+**Your AI's wrap-up, as cards you can act on in five seconds.**
+
+A Claude skill that turns every final summary, round-up and status report into compact stacked cards: one line per item, the thing that needs you marked, and a one-tap button to act on it. Teach it once, and no chat ever has to learn your format again: **7 turns of back-and-forth per chat becomes 0.**
 
 <img src="docs/img/example-cards.svg" width="420" alt="Example: six stacked cards. Only you can do, Money, Builds, Missing, What I'd do, Usage.">
 
-Most AI summaries are a wall of prose with the one thing you need to do buried in paragraph three. Brevity skills make the wall shorter. This skill changes its shape:
+## Before and after
+
+The same end-of-week report, same facts. ([all five versions](examples/same-summary/))
+
+**Before**: a normal AI summary. The one thing you must do this week is in paragraph four.
+
+> Here's where everything stands after this week's work. On the money side, invoice 144 for $4,200 was paid on December 9, which is great. The $320 refund request has unfortunately been refused twice now, so we may need to think about escalating it… *(a paragraph on builds)* …There are a couple of things that only you can do. Most importantly, the vendor contract needs your signature by Friday…
+
+**After**: summary-cards.
+
+```text
+Only you can do
+  Sign vendor contract · due Fri · needs you     [Open the contract ↗]
+
+Money
+  Invoice 144     · $4,200 · paid Dec 9
+  Refund request  · $320   · refused twice
+  Q1 retainer     · $3,000 · waiting on reply
+
+Builds
+  Mobile app      · 3 bugs fixed · tested on device
+  Dashboard       · v2 deployed  · 0 errors 24h
+  Pricing page    · copy ready   · needs you     [Approve the copy ↗]
+
+Missing
+  Ad spend        · not read · account not connected
+
+What I'd do
+  Escalate the refund · Ship pricing Monday      [Go with both ↗]
+```
+
+Same facts in half the words (243 to 114), and every decision is one tap.
+
+## What it does
 
 - **One card per group** (money, builds, people), one line per item: **Name** · number · status.
 - **Anything that needs you is marked and gets its own button**, so you act in one tap instead of typing a reply.
