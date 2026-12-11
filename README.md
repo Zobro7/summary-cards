@@ -63,22 +63,21 @@ The layout above took **7 user turns and 4 redrawn drafts** to settle in one rea
 
 The dollar amounts are small. The real saving is the 7 turns of your attention per chat, and a format that doesn't drift. Full method, every assumption and the honest caveats (HTML cards cost more output tokens than prose): [docs/token-savings.md](docs/token-savings.md).
 
-## How it compares
+## Works with caveman and ADHD skills
 
-Caveman, i-have-adhd and similar skills are good at what they do: they make **every reply** shorter or more action-first. summary-cards does a different job: it gives **the final report** a visual structure with one-tap actions. They combine well: caveman for the chat, summary-cards for the wrap-up.
+summary-cards isn't a replacement for caveman, i-have-adhd or similar skills. They make **every reply** shorter and action-first while you work. summary-cards only shapes **the final report**: grouped cards and one-tap actions. Run them together: caveman for the chat, summary-cards for the wrap-up.
 
-| Built into the skill's instructions | caveman | i-have-adhd | i-really-have-adhd | **summary-cards** |
+| Job | caveman | i-have-adhd | i-really-have-adhd | **summary-cards** |
 |---|:-:|:-:|:-:|:-:|
-| Answer or action first | yes | yes | yes | yes |
-| Grouped visual layout (cards) | no, bans decorative tables | no | no | **yes** |
-| One-tap button per item that needs you | no | no | no | **yes** |
-| Separate "only you can do" section | no | no | no | **yes** |
-| Names what couldn't be checked | no | no | no | **yes** |
-| Fewest output tokens | **best** | good | good | markdown good, HTML highest |
-| Shapes every reply, not just summaries | **yes** | **yes** | **yes** | no, by design |
+| Short, answer-first replies all session | **yes** | **yes** | **yes** | no, stays out of normal replies |
+| Fewest output tokens | **yes** | yes | yes | markdown yes, HTML no |
+| Time estimates and "step 3 of 5" during work | no | **yes** | **yes** | no |
 | Published benchmarks | **yes** | no | no | token model only |
+| Final report as grouped cards | no | no | no | **yes** |
+| One-tap button for each thing that needs you | no | no | no | **yes** |
+| "Only you can do" first, "Missing" named | no | no | no | **yes** |
 
-Sources, quotes and where each skill wins: [docs/comparison.md](docs/comparison.md).
+There's no conflict: summary-cards has no always-on mode, so it only fires when a final summary is due. Sources and quotes from each skill: [docs/comparison.md](docs/comparison.md).
 
 ## Install
 

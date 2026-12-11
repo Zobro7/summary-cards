@@ -70,7 +70,7 @@ Reproduce: `python3 scripts/token_model.py`. Change any assumption at the top of
 
 ## 4. Honest caveats
 
-- **vs a pasted prompt, the HTML path is a wash on cost** ($0.025 vs $0.023 per chat). The skill wins there on zero turns and on the details a short paste forgets: the locked size, buttons per ask, the "missing" card.
+- **vs a pasted prompt, the HTML path is a wash on cost** ($0.025 vs $0.023 per chat). The skill comes out ahead there on zero turns and on the details a short paste forgets: the locked size, buttons per ask, the "missing" card.
 - **HTML cards cost more output tokens than prose, every time they're drawn.** The same summary measured 315 tokens as default prose, 141 in caveman style, 252 as markdown cards and 1,531 as HTML cards (660 of those are the style block). See `examples/same-summary/`. If output cost matters more than readability, use the markdown path, or pair this skill with a brevity skill for everything that isn't a final summary.
 - **The listing costs something even in chats that never use it:** 68 tokens per turn, cached at $0.20/M, so about $0.0003 for a 20-turn chat.
 - **One measured chat.** The 7-turn exchange is a single real case. Your first-time setup may take fewer turns or more.
