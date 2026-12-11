@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="639" viewBox="0 0 420 639" role="img" aria-label="Example summary cards">
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1f1f1e}
+.card{fill:#f5f5f3;stroke:rgba(0,0,0,.14);stroke-width:.5} .card.warn{stroke:#a35a00;stroke-width:.8}
+.ht{font-size:14px;font-weight:500} .row{font-size:13px} .b{font-weight:600} .muted{fill:#6b6a66}
+.warnc{fill:#a35a00} .ic{fill:none;stroke:#1f1f1e;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round} .ic.warnc{stroke:#a35a00;fill:none}
+.btn{fill:none;stroke:rgba(0,0,0,.2);stroke-width:.6} .bt{font-size:13px;font-weight:500;fill:#2a5bd7}
+@media (prefers-color-scheme:dark){text{fill:#ecebe7} .card{fill:#2a2a28;stroke:rgba(255,255,255,.16)} .card.warn{stroke:#f0a94b}
+.muted{fill:#a3a29d} .warnc{fill:#f0a94b} .ic{stroke:#ecebe7} .ic.warnc{stroke:#f0a94b;fill:none} .btn{stroke:rgba(255,255,255,.25)} .bt{fill:#8fb0ff}}
+</style>
+<rect class="card warn" x="0.5" y="0.5" width="419" height="108.0" rx="12"/>
+<g class="ic warnc" transform="translate(12,11)"><path d="M8 2.5 14.5 13.5H1.5Z M8 6.5v3.2 M8 11.4v.1" /></g>
+<text class="ht warnc" x="34" y="24">Only you can do</text>
+<text class="row" x="12" y="47"><tspan class="b">Sign vendor contract</tspan> · due Fri · <tspan class="warnc">needs you</tspan></text>
+<text class="row muted" x="12" y="66.5">Redlines done, PDF ready to sign</text>
+<rect class="btn" x="12" y="75.0" width="158.8" height="22" rx="8"/><text class="bt" x="23" y="90.5">Open the contract ↗</text>
+<rect class="card" x="0.5" y="114.5" width="419" height="99.5" rx="12"/>
+<g class="ic" transform="translate(12,125.0)"><rect x="1.5" y="4" width="13" height="8.5" rx="1.5"/><circle cx="8" cy="8.25" r="2"/></g>
+<text class="ht" x="34" y="138.0">Money</text>
+<text class="row" x="12" y="161.0"><tspan class="b">Invoice 144</tspan> · $4,200 · paid Dec 9</text>
+<text class="row" x="12" y="180.5"><tspan class="b">Refund request</tspan> · $320 · refused twice</text>
+<text class="row muted" x="12" y="200.0"><tspan class="b">Q1 retainer</tspan> · $3,000 · waiting on reply</text>
+<rect class="card" x="0.5" y="220.0" width="419" height="147.0" rx="12"/>
+<g class="ic" transform="translate(12,230.5)"><path d="M2 13.5 8.5 7 M7 4.5l2-2 4.5 4.5-2 2z"/></g>
+<text class="ht" x="34" y="243.5">Builds</text>
+<text class="row" x="12" y="266.5"><tspan class="b">1. Mobile app</tspan> · 3 bugs fixed · tested on device</text>
+<text class="row" x="12" y="286.0"><tspan class="b">2. Dashboard</tspan> · v2 deployed · 0 errors 24h</text>
+<text class="row" x="12" y="305.5"><tspan class="b">Pricing page</tspan> · copy ready · <tspan class="warnc">needs you</tspan></text>
+<rect class="btn" x="12" y="314.0" width="151.6" height="22" rx="8"/><text class="bt" x="23" y="329.5">Approve the copy ↗</text>
+<text class="row muted" x="12" y="353.0"><tspan class="b">Onboarding emails</tspan> · parked till Jan</text>
+<rect class="card" x="0.5" y="373.0" width="419" height="60.5" rx="12"/>
+<g class="ic" transform="translate(12,383.5)"><path d="M1.5 8s2.5-4.5 6.5-4.5S14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z M2 2l12 12"/></g>
+<text class="ht" x="34" y="396.5">Missing</text>
+<text class="row muted" x="12" y="419.5"><tspan class="b">Ad spend</tspan> · not read · account not connected</text>
+<rect class="card" x="0.5" y="439.5" width="419" height="108.0" rx="12"/>
+<g class="ic" transform="translate(12,450.0)"><path d="M5.5 11.5h5 M6.5 14h3 M8 1.8a4.2 4.2 0 0 0-2.5 7.6v2.1h5V9.4A4.2 4.2 0 0 0 8 1.8z"/></g>
+<text class="ht" x="34" y="463.0">What I&#x27;d do</text>
+<text class="row" x="12" y="486.0"><tspan class="b">Escalate the refund</tspan> · two refusals, card dispute next</text>
+<text class="row" x="12" y="505.5"><tspan class="b">Ship pricing Monday</tspan> · copy is the only blocker</text>
+<rect class="btn" x="12" y="514.0" width="122.8" height="22" rx="8"/><text class="bt" x="23" y="529.5">Go with both ↗</text>
+<rect class="card" x="0.5" y="553.5" width="419" height="80.0" rx="12"/>
+<g class="ic" transform="translate(12,564.0)"><path d="M2.2 11.5a6 6 0 1 1 11.6 0 M8 9.5l3-3"/></g>
+<text class="ht" x="34" y="577.0">Usage</text>
+<text class="row" x="12" y="600.0"><tspan class="b">This week</tspan> · 41% used · resets Mon 10:30</text>
+<text class="row" x="12" y="619.5"><tspan class="b">Next 5h</tspan> · 12% used · resets 16:00</text>
+</svg>

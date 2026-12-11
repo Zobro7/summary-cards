@@ -1,0 +1,8 @@
+{
+  "name": "summary-cards",
+  "private": true,
+  "type": "module",
+  "description": "Token counting for the summary-cards Claude skill docs",
+  "scripts": { "count": "node scripts/count_tokens.mjs skills/summary-cards/SKILL.md skills/summary-cards/assets/card-template.html examples/same-summary/*" },
+  "devDependencies": { "@anthropic-ai/tokenizer": "^0.0.4" }
+}

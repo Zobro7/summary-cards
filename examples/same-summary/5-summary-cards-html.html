@@ -1,0 +1,77 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+<style>
+.sc {
+  --sc-surface: var(--surface-2, var(--color-background-secondary, #f5f5f3));
+  --sc-border: var(--border, var(--color-border-tertiary, rgba(0,0,0,.12)));
+  --sc-text: var(--text-primary, var(--color-text-primary, #1f1f1e));
+  --sc-muted: var(--text-secondary, var(--color-text-secondary, #6b6a66));
+  --sc-warn: var(--text-warning, var(--color-text-warning, #a35a00));
+  --sc-accent: var(--text-accent, var(--color-text-info, #2a5bd7));
+  display: flex; flex-direction: column; gap: 6px;
+  font: 400 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--sc-text); max-width: 420px;
+}
+@media (prefers-color-scheme: dark) {
+  .sc:not([data-host-theme]) {
+    --sc-surface: #2a2a28; --sc-border: rgba(255,255,255,.14);
+    --sc-text: #ecebe7; --sc-muted: #a3a29d; --sc-warn: #f0a94b; --sc-accent: #8fb0ff;
+  }
+}
+.sc-card { background: var(--sc-surface); border: 0.5px solid var(--sc-border);
+  border-radius: 12px; padding: 10px 12px; }
+.sc-card.warn { border-color: var(--sc-warn); }
+.sc-h { display: flex; align-items: center; gap: 6px; margin: 0 0 4px;
+  font-size: 14px; font-weight: 500; }
+.sc-card.warn .sc-h { color: var(--sc-warn); }
+.sc-h i { font-size: 16px; }
+.sc-r { margin: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sc-r b { font-weight: 500; }
+.sc-r.muted { color: var(--sc-muted); }
+.sc-need { color: var(--sc-warn); }
+.sc-btn { display: inline-block; margin: 3px 0 4px; padding: 4px 10px; font: inherit;
+  font-weight: 500; color: var(--sc-accent); background: transparent;
+  border: 0.5px solid var(--sc-border); border-radius: 8px; cursor: pointer; }
+</style>
+<div class="sc">
+  <div class="sc-card warn">
+    <div class="sc-h"><i class="ti ti-alert-triangle"></i>Only you can do</div>
+    <div class="sc-r"><b>Sign vendor contract</b> · due Fri · <span class="sc-need">needs you</span></div>
+    <div class="sc-r muted">Redlines done, PDF ready to sign</div>
+    <button class="sc-btn" onclick="scOpen('https://example.com/contract')">Open the contract ↗</button>
+  </div>
+  <div class="sc-card">
+    <div class="sc-h"><i class="ti ti-cash"></i>Money</div>
+    <div class="sc-r"><b>Invoice 144</b> · $4,200 · paid Dec 9</div>
+    <div class="sc-r"><b>Refund request</b> · $320 · refused twice</div>
+    <div class="sc-r muted"><b>Q1 retainer</b> · $3,000 · waiting on reply</div>
+  </div>
+  <div class="sc-card">
+    <div class="sc-h"><i class="ti ti-hammer"></i>Builds</div>
+    <div class="sc-r">1. <b>Mobile app</b> · 3 bugs fixed · tested on device</div>
+    <div class="sc-r">2. <b>Dashboard</b> · v2 deployed · 0 errors 24h</div>
+    <div class="sc-r"><b>Pricing page</b> · copy ready · <span class="sc-need">needs you</span></div>
+    <button class="sc-btn" onclick="scSend('Approve the pricing page copy')">Approve the copy ↗</button>
+    <div class="sc-r muted"><b>Onboarding emails</b> · parked till Jan</div>
+  </div>
+  <div class="sc-card">
+    <div class="sc-h"><i class="ti ti-eye-off"></i>Missing</div>
+    <div class="sc-r muted"><b>Ad spend</b> · not read · account not connected</div>
+  </div>
+  <div class="sc-card">
+    <div class="sc-h"><i class="ti ti-bulb"></i>What I'd do</div>
+    <div class="sc-r"><b>Escalate the refund</b> · two refusals, card dispute next</div>
+    <div class="sc-r"><b>Ship pricing Monday</b> · copy is the only blocker</div>
+    <button class="sc-btn" onclick="scSend('Go: escalate the refund and ship pricing Monday')">Go with both ↗</button>
+  </div>
+  <div class="sc-card">
+    <div class="sc-h"><i class="ti ti-gauge"></i>Usage</div>
+    <div class="sc-r"><b>This week</b> · 41% used · resets Mon 10:30</div>
+    <div class="sc-r"><b>Next 5h</b> · 12% used · resets 16:00</div>
+  </div>
+</div>
+<script>
+function scSend(t){ if (typeof sendPrompt==='function') return sendPrompt(t);
+  if (navigator.clipboard) navigator.clipboard.writeText(t); }
+function scOpen(u){ if (typeof openLink==='function') return openLink(u);
+  window.open(u,'_blank','noopener'); }
+</script>

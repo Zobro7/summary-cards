@@ -1,0 +1,11 @@
+{
+  "name": "summary-cards",
+  "owner": { "name": "summary-cards contributors" },
+  "plugins": [
+    {
+      "name": "summary-cards",
+      "source": "./",
+      "description": "Final summaries as compact, tappable cards that scan in seconds on a phone."
+    }
+  ]
+}
