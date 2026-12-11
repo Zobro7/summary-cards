@@ -85,7 +85,7 @@ Sources, quotes and where each skill wins: [docs/comparison.md](docs/comparison.
 **Claude Code (personal skill)**
 
 ```bash
-git clone https://github.com/reachapplabs-cloud/summary-cards.git
+git clone https://github.com/Zobro7/summary-cards.git
 mkdir -p ~/.claude/skills
 cp -r summary-cards/skills/summary-cards ~/.claude/skills/
 ```
@@ -93,7 +93,7 @@ cp -r summary-cards/skills/summary-cards ~/.claude/skills/
 **Claude Code (plugin)**
 
 ```bash
-/plugin marketplace add reachapplabs-cloud/summary-cards
+/plugin marketplace add Zobro7/summary-cards
 /plugin install summary-cards@summary-cards
 ```
 
