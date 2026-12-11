@@ -130,3 +130,7 @@ Change the size block or the fixed cards in `SKILL.md`. Keep the row pattern (**
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Author
+
+Made by [@ZohebArif](https://x.com/ZohebArif). Feedback and pull requests welcome.
